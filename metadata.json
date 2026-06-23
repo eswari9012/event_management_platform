@@ -1,0 +1,6 @@
+{
+  "name": "EventHub Event Management",
+  "description": "Comprehensive event ticketing and booking platform with role-based dashboards (User, Organizer, Admin), interactive SVG seating charts, QR tickets, real-time analytics, and server-side AI assistance for descriptions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
